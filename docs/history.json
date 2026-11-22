@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-21",
+  "lastUpdated": "2026-11-22",
   "previousSignals": {
     "500002": "WATCH",
     "500003": "WATCH",
@@ -13,12 +13,12 @@
     "500038": "AVOID",
     "500039": "AVOID",
     "500040": "AVOID",
-    "500041": "AVOID",
+    "500041": "WATCH",
     "500042": "AVOID",
     "500043": "WATCH",
     "500048": "AVOID",
     "500049": "WATCH",
-    "500052": "WATCH",
+    "500052": "AVOID",
     "500067": "AVOID",
     "500068": "AVOID",
     "500084": "AVOID",
@@ -61,7 +61,7 @@
     "500182": "WATCH",
     "500183": "AVOID",
     "500184": "WATCH",
-    "500185": "WATCH",
+    "500185": "HOLD",
     "500186": "AVOID",
     "500187": "WATCH",
     "500188": "HOLD",
@@ -524,7 +524,7 @@
     "530555": "AVOID",
     "530655": "WATCH",
     "530699": "AVOID",
-    "530813": "AVOID",
+    "530813": "WATCH",
     "530843": "AVOID",
     "530879": "AVOID",
     "530927": "AVOID",
@@ -540,7 +540,7 @@
     "531201": "WATCH",
     "531209": "AVOID",
     "531213": "WATCH",
-    "531266": "AVOID",
+    "531266": "WATCH",
     "531335": "AVOID",
     "531344": "WATCH",
     "531349": "AVOID",
@@ -629,7 +629,7 @@
     "532461": "HOLD",
     "532466": "WATCH",
     "532468": "WATCH",
-    "532477": "HOLD",
+    "532477": "BUY",
     "532478": "WATCH",
     "532482": "AVOID",
     "532483": "BUY",
@@ -655,7 +655,7 @@
     "532539": "WATCH",
     "532540": "HOLD",
     "532541": "WATCH",
-    "532548": "WATCH",
+    "532548": "AVOID",
     "532553": "AVOID",
     "532555": "AVOID",
     "532605": "WATCH",
@@ -708,7 +708,7 @@
     "532772": "HOLD",
     "532775": "AVOID",
     "532777": "WATCH",
-    "532779": "AVOID",
+    "532779": "WATCH",
     "532783": "AVOID",
     "532784": "WATCH",
     "532790": "AVOID",
@@ -983,7 +983,7 @@
     "540975": "WATCH",
     "541019": "WATCH",
     "541143": "AVOID",
-    "541153": "WATCH",
+    "541153": "HOLD",
     "541154": "WATCH",
     "541163": "WATCH",
     "541167": "AVOID",
@@ -1038,7 +1038,7 @@
     "542907": "AVOID",
     "542919": "WATCH",
     "542920": "HOLD",
-    "543064": "AVOID",
+    "543064": "WATCH",
     "543066": "BUY",
     "543187": "WATCH",
     "543212": "WATCH",
@@ -1184,7 +1184,7 @@
     "543932": "AVOID",
     "543933": "AVOID",
     "543936": "AVOID",
-    "543940": "WATCH",
+    "543940": "HOLD",
     "543942": "WATCH",
     "543945": "WATCH",
     "543950": "WATCH",
@@ -1777,6 +1777,24 @@
       "isBank": true,
       "gnpa": 1.33,
       "roe": 18
+    },
+    {
+      "id": "532477",
+      "name": "Union Bank of India",
+      "sector": "Banking",
+      "entryDate": "2026-11-22",
+      "entryScores": {
+        "qScore": 65,
+        "vScore": 58,
+        "mScore": 92,
+        "ccs": 68,
+        "evmed": "+9",
+        "signal": "BUY"
+      },
+      "priceCagr1Y": 45,
+      "isBank": true,
+      "gnpa": 2.42,
+      "roe": 15
     }
   ],
   "closedCalls": [
@@ -3058,16 +3076,6 @@
   ],
   "dailySnapshots": [
     {
-      "date": "2026-08-24",
-      "totalCompanies": 1433,
-      "buy": 15,
-      "hold": 99,
-      "watch": 577,
-      "avoid": 742,
-      "avgCCS": 44,
-      "activeCalls": 15
-    },
-    {
       "date": "2026-08-25",
       "totalCompanies": 1433,
       "buy": 15,
@@ -3956,11 +3964,21 @@
       "avoid": 810,
       "avgCCS": 40,
       "activeCalls": 19
+    },
+    {
+      "date": "2026-11-22",
+      "totalCompanies": 1433,
+      "buy": 21,
+      "hold": 93,
+      "watch": 512,
+      "avoid": 807,
+      "avgCCS": 40,
+      "activeCalls": 20
     }
   ],
   "stats": {
-    "totalCallsEver": 70,
-    "currentActiveCalls": 19,
+    "totalCallsEver": 71,
+    "currentActiveCalls": 20,
     "closedCalls": 51,
     "vindicatedCalls": 25
   }
