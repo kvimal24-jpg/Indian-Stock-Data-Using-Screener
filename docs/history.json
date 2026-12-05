@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-04",
+  "lastUpdated": "2026-12-05",
   "previousSignals": {
     "500002": "WATCH",
     "500003": "WATCH",
@@ -13,7 +13,7 @@
     "500038": "AVOID",
     "500039": "AVOID",
     "500040": "AVOID",
-    "500041": "AVOID",
+    "500041": "WATCH",
     "500042": "AVOID",
     "500043": "WATCH",
     "500048": "AVOID",
@@ -82,7 +82,7 @@
     "500241": "WATCH",
     "500243": "AVOID",
     "500245": "WATCH",
-    "500247": "HOLD",
+    "500247": "BUY",
     "500249": "WATCH",
     "500250": "WATCH",
     "500251": "WATCH",
@@ -326,7 +326,7 @@
     "512455": "WATCH",
     "512463": "AVOID",
     "512529": "WATCH",
-    "512573": "AVOID",
+    "512573": "WATCH",
     "512599": "WATCH",
     "513023": "AVOID",
     "513097": "WATCH",
@@ -380,7 +380,7 @@
     "517522": "WATCH",
     "517544": "WATCH",
     "517569": "WATCH",
-    "519091": "AVOID",
+    "519091": "WATCH",
     "519126": "WATCH",
     "519156": "WATCH",
     "519183": "WATCH",
@@ -458,7 +458,7 @@
     "524226": "AVOID",
     "524230": "WATCH",
     "524348": "AVOID",
-    "524372": "AVOID",
+    "524372": "WATCH",
     "524394": "HOLD",
     "524404": "AVOID",
     "524470": "AVOID",
@@ -582,7 +582,7 @@
     "532189": "WATCH",
     "532209": "WATCH",
     "532210": "HOLD",
-    "532215": "HOLD",
+    "532215": "BUY",
     "532218": "BUY",
     "532221": "AVOID",
     "532234": "HOLD",
@@ -648,7 +648,7 @@
     "532523": "AVOID",
     "532524": "AVOID",
     "532525": "BUY",
-    "532527": "AVOID",
+    "532527": "WATCH",
     "532528": "AVOID",
     "532531": "AVOID",
     "532538": "AVOID",
@@ -1310,7 +1310,7 @@
     "544306": "WATCH",
     "544307": "WATCH",
     "544309": "WATCH",
-    "544310": "WATCH",
+    "544310": "AVOID",
     "544311": "WATCH",
     "544314": "AVOID",
     "544316": "AVOID",
@@ -1705,6 +1705,42 @@
       "isBank": true,
       "gnpa": 2.42,
       "roe": 15
+    },
+    {
+      "id": "500247",
+      "name": "Kotak Mahindra Bank Ltd.",
+      "sector": "Banking",
+      "entryDate": "2026-12-05",
+      "entryScores": {
+        "qScore": 89,
+        "vScore": 55,
+        "mScore": 62,
+        "ccs": 72,
+        "evmed": "+10",
+        "signal": "BUY"
+      },
+      "priceCagr1Y": 23,
+      "isBank": true,
+      "gnpa": 1.04,
+      "roe": 12
+    },
+    {
+      "id": "532215",
+      "name": "AXIS Bank Ltd.",
+      "sector": "Banking",
+      "entryDate": "2026-12-05",
+      "entryScores": {
+        "qScore": 72,
+        "vScore": 68,
+        "mScore": 57,
+        "ccs": 68,
+        "evmed": "+14",
+        "signal": "BUY"
+      },
+      "priceCagr1Y": 13,
+      "isBank": true,
+      "gnpa": 1.16,
+      "roe": 13
     }
   ],
   "closedCalls": [
@@ -3236,16 +3272,6 @@
   ],
   "dailySnapshots": [
     {
-      "date": "2026-09-05",
-      "totalCompanies": 1433,
-      "buy": 16,
-      "hold": 101,
-      "watch": 575,
-      "avoid": 741,
-      "avgCCS": 44,
-      "activeCalls": 16
-    },
-    {
       "date": "2026-09-06",
       "totalCompanies": 1433,
       "buy": 16,
@@ -4134,11 +4160,21 @@
       "avoid": 811,
       "avgCCS": 40,
       "activeCalls": 15
+    },
+    {
+      "date": "2026-12-05",
+      "totalCompanies": 1433,
+      "buy": 19,
+      "hold": 94,
+      "watch": 513,
+      "avoid": 807,
+      "avgCCS": 40,
+      "activeCalls": 17
     }
   ],
   "stats": {
-    "totalCallsEver": 76,
-    "currentActiveCalls": 15,
+    "totalCallsEver": 78,
+    "currentActiveCalls": 17,
     "closedCalls": 61,
     "vindicatedCalls": 32
   }
