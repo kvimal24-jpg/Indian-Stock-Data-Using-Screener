@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-05",
+  "lastUpdated": "2026-12-06",
   "previousSignals": {
     "500002": "WATCH",
     "500003": "WATCH",
@@ -18,7 +18,7 @@
     "500043": "WATCH",
     "500048": "AVOID",
     "500049": "WATCH",
-    "500052": "WATCH",
+    "500052": "AVOID",
     "500067": "AVOID",
     "500068": "AVOID",
     "500084": "AVOID",
@@ -41,7 +41,7 @@
     "500114": "AVOID",
     "500116": "WATCH",
     "500117": "AVOID",
-    "500123": "AVOID",
+    "500123": "WATCH",
     "500124": "WATCH",
     "500125": "AVOID",
     "500126": "HOLD",
@@ -82,7 +82,7 @@
     "500241": "WATCH",
     "500243": "AVOID",
     "500245": "WATCH",
-    "500247": "BUY",
+    "500247": "HOLD",
     "500249": "WATCH",
     "500250": "WATCH",
     "500251": "WATCH",
@@ -114,7 +114,7 @@
     "500336": "WATCH",
     "500338": "AVOID",
     "500339": "AVOID",
-    "500355": "AVOID",
+    "500355": "WATCH",
     "500365": "AVOID",
     "500368": "AVOID",
     "500378": "AVOID",
@@ -154,7 +154,7 @@
     "500510": "AVOID",
     "500520": "WATCH",
     "500530": "AVOID",
-    "500547": "AVOID",
+    "500547": "WATCH",
     "500550": "AVOID",
     "500570": "WATCH",
     "500575": "AVOID",
@@ -524,7 +524,7 @@
     "530555": "AVOID",
     "530655": "WATCH",
     "530699": "AVOID",
-    "530813": "AVOID",
+    "530813": "WATCH",
     "530843": "AVOID",
     "530879": "AVOID",
     "530927": "AVOID",
@@ -574,7 +574,7 @@
     "532156": "AVOID",
     "532162": "AVOID",
     "532163": "WATCH",
-    "532174": "HOLD",
+    "532174": "BUY",
     "532175": "AVOID",
     "532178": "AVOID",
     "532181": "AVOID",
@@ -645,10 +645,10 @@
     "532509": "WATCH",
     "532514": "WATCH",
     "532522": "WATCH",
-    "532523": "AVOID",
+    "532523": "WATCH",
     "532524": "AVOID",
     "532525": "BUY",
-    "532527": "WATCH",
+    "532527": "AVOID",
     "532528": "AVOID",
     "532531": "AVOID",
     "532538": "AVOID",
@@ -1054,7 +1054,7 @@
     "543238": "WATCH",
     "543242": "AVOID",
     "543243": "WATCH",
-    "543245": "HOLD",
+    "543245": "WATCH",
     "543248": "AVOID",
     "543249": "AVOID",
     "543253": "AVOID",
@@ -1130,7 +1130,7 @@
     "543482": "WATCH",
     "543489": "WATCH",
     "543490": "AVOID",
-    "543498": "AVOID",
+    "543498": "WATCH",
     "543514": "AVOID",
     "543517": "AVOID",
     "543523": "HOLD",
@@ -1707,24 +1707,6 @@
       "roe": 15
     },
     {
-      "id": "500247",
-      "name": "Kotak Mahindra Bank Ltd.",
-      "sector": "Banking",
-      "entryDate": "2026-12-05",
-      "entryScores": {
-        "qScore": 89,
-        "vScore": 55,
-        "mScore": 62,
-        "ccs": 72,
-        "evmed": "+10",
-        "signal": "BUY"
-      },
-      "priceCagr1Y": 23,
-      "isBank": true,
-      "gnpa": 1.04,
-      "roe": 12
-    },
-    {
       "id": "532215",
       "name": "AXIS Bank Ltd.",
       "sector": "Banking",
@@ -1741,6 +1723,24 @@
       "isBank": true,
       "gnpa": 1.16,
       "roe": 13
+    },
+    {
+      "id": "532174",
+      "name": "ICICI Bank Ltd.",
+      "sector": "Banking",
+      "entryDate": "2026-12-06",
+      "entryScores": {
+        "qScore": 89,
+        "vScore": 56,
+        "mScore": 55,
+        "ccs": 71,
+        "evmed": "+8",
+        "signal": "BUY"
+      },
+      "priceCagr1Y": 19,
+      "isBank": true,
+      "gnpa": 1.2,
+      "roe": 16
     }
   ],
   "closedCalls": [
@@ -3268,19 +3268,34 @@
       },
       "exitReason": "Fully valued — price caught up with earnings (signal: HOLD)",
       "priceCagr1YAtExit": null
+    },
+    {
+      "id": "500247",
+      "name": "Kotak Mahindra Bank Ltd.",
+      "sector": "Banking",
+      "entryDate": "2026-12-05",
+      "exitDate": "2026-12-06",
+      "entryScores": {
+        "qScore": 89,
+        "vScore": 55,
+        "mScore": 62,
+        "ccs": 72,
+        "evmed": "+10",
+        "signal": "BUY"
+      },
+      "exitScores": {
+        "qScore": 89,
+        "vScore": 53,
+        "mScore": 62,
+        "ccs": 71,
+        "evmed": "+9",
+        "signal": "HOLD"
+      },
+      "exitReason": "Fully valued — price caught up with earnings (signal: HOLD)",
+      "priceCagr1YAtExit": 23
     }
   ],
   "dailySnapshots": [
-    {
-      "date": "2026-09-06",
-      "totalCompanies": 1433,
-      "buy": 16,
-      "hold": 102,
-      "watch": 583,
-      "avoid": 732,
-      "avgCCS": 44,
-      "activeCalls": 16
-    },
     {
       "date": "2026-09-07",
       "totalCompanies": 1433,
@@ -4170,12 +4185,22 @@
       "avoid": 807,
       "avgCCS": 40,
       "activeCalls": 17
+    },
+    {
+      "date": "2026-12-06",
+      "totalCompanies": 1433,
+      "buy": 19,
+      "hold": 93,
+      "watch": 518,
+      "avoid": 803,
+      "avgCCS": 40,
+      "activeCalls": 17
     }
   ],
   "stats": {
-    "totalCallsEver": 78,
+    "totalCallsEver": 79,
     "currentActiveCalls": 17,
-    "closedCalls": 61,
-    "vindicatedCalls": 32
+    "closedCalls": 62,
+    "vindicatedCalls": 33
   }
 }
