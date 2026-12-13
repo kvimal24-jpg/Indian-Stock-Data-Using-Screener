@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-12",
+  "lastUpdated": "2026-12-13",
   "previousSignals": {
     "500002": "WATCH",
     "500003": "WATCH",
@@ -204,7 +204,7 @@
     "503101": "WATCH",
     "503310": "AVOID",
     "503681": "AVOID",
-    "503806": "WATCH",
+    "503806": "HOLD",
     "503811": "WATCH",
     "503960": "AVOID",
     "504000": "AVOID",
@@ -1079,7 +1079,7 @@
     "543288": "WATCH",
     "543299": "WATCH",
     "543300": "HOLD",
-    "543306": "AVOID",
+    "543306": "WATCH",
     "543308": "AVOID",
     "543311": "AVOID",
     "543317": "WATCH",
@@ -3365,16 +3365,6 @@
   ],
   "dailySnapshots": [
     {
-      "date": "2026-09-12",
-      "totalCompanies": 1433,
-      "buy": 17,
-      "hold": 103,
-      "watch": 599,
-      "avoid": 714,
-      "avgCCS": 45,
-      "activeCalls": 17
-    },
-    {
       "date": "2026-09-13",
       "totalCompanies": 1433,
       "buy": 17,
@@ -4261,6 +4251,16 @@
       "hold": 94,
       "watch": 513,
       "avoid": 805,
+      "avgCCS": 40,
+      "activeCalls": 18
+    },
+    {
+      "date": "2026-12-13",
+      "totalCompanies": 1433,
+      "buy": 21,
+      "hold": 95,
+      "watch": 513,
+      "avoid": 804,
       "avgCCS": 40,
       "activeCalls": 18
     }
