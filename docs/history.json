@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-19",
+  "lastUpdated": "2026-12-20",
   "previousSignals": {
     "500002": "WATCH",
     "500003": "WATCH",
@@ -197,14 +197,14 @@
     "502180": "AVOID",
     "502219": "WATCH",
     "502330": "AVOID",
-    "502355": "AVOID",
+    "502355": "WATCH",
     "502450": "AVOID",
     "502986": "WATCH",
     "503100": "AVOID",
     "503101": "WATCH",
     "503310": "AVOID",
     "503681": "AVOID",
-    "503806": "WATCH",
+    "503806": "HOLD",
     "503811": "WATCH",
     "503960": "AVOID",
     "504000": "AVOID",
@@ -382,7 +382,7 @@
     "517569": "WATCH",
     "519091": "WATCH",
     "519126": "WATCH",
-    "519156": "AVOID",
+    "519156": "WATCH",
     "519183": "WATCH",
     "519477": "AVOID",
     "519552": "AVOID",
@@ -619,7 +619,7 @@
     "532406": "AVOID",
     "532407": "AVOID",
     "532408": "WATCH",
-    "532424": "AVOID",
+    "532424": "WATCH",
     "532430": "AVOID",
     "532432": "WATCH",
     "532439": "WATCH",
@@ -1167,7 +1167,7 @@
     "543669": "AVOID",
     "543686": "WATCH",
     "543689": "WATCH",
-    "543709": "AVOID",
+    "543709": "WATCH",
     "543711": "AVOID",
     "543712": "AVOID",
     "543714": "AVOID",
@@ -1310,7 +1310,7 @@
     "544306": "WATCH",
     "544307": "WATCH",
     "544309": "WATCH",
-    "544310": "AVOID",
+    "544310": "WATCH",
     "544311": "WATCH",
     "544314": "AVOID",
     "544316": "AVOID",
@@ -1687,6 +1687,24 @@
       "isBank": true,
       "gnpa": 1.16,
       "roe": 13
+    },
+    {
+      "id": "540611",
+      "name": "AU Small Finance Bank Limited",
+      "sector": "Banking",
+      "entryDate": "2026-12-20",
+      "entryScores": {
+        "qScore": 92,
+        "vScore": 57,
+        "mScore": 45,
+        "ccs": 70,
+        "evmed": "+5",
+        "signal": "BUY"
+      },
+      "priceCagr1Y": -3,
+      "isBank": true,
+      "gnpa": 1.99,
+      "roe": 14
     }
   ],
   "closedCalls": [
@@ -3393,16 +3411,6 @@
   ],
   "dailySnapshots": [
     {
-      "date": "2026-09-20",
-      "totalCompanies": 1433,
-      "buy": 17,
-      "hold": 103,
-      "watch": 591,
-      "avoid": 722,
-      "avgCCS": 45,
-      "activeCalls": 17
-    },
-    {
       "date": "2026-09-21",
       "totalCompanies": 1433,
       "buy": 17,
@@ -4291,11 +4299,21 @@
       "avoid": 810,
       "avgCCS": 40,
       "activeCalls": 14
+    },
+    {
+      "date": "2026-12-20",
+      "totalCompanies": 1433,
+      "buy": 18,
+      "hold": 91,
+      "watch": 519,
+      "avoid": 805,
+      "avgCCS": 40,
+      "activeCalls": 15
     }
   ],
   "stats": {
-    "totalCallsEver": 82,
-    "currentActiveCalls": 14,
+    "totalCallsEver": 83,
+    "currentActiveCalls": 15,
     "closedCalls": 68,
     "vindicatedCalls": 37
   }
