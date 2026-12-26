@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-25",
+  "lastUpdated": "2026-12-26",
   "previousSignals": {
     "500002": "WATCH",
     "500003": "WATCH",
@@ -62,7 +62,7 @@
     "500183": "AVOID",
     "500184": "WATCH",
     "500185": "HOLD",
-    "500186": "WATCH",
+    "500186": "AVOID",
     "500187": "WATCH",
     "500188": "HOLD",
     "500191": "AVOID",
@@ -292,7 +292,7 @@
     "508933": "AVOID",
     "508954": "AVOID",
     "508989": "AVOID",
-    "509079": "AVOID",
+    "509079": "WATCH",
     "509243": "AVOID",
     "509438": "AVOID",
     "509480": "HOLD",
@@ -382,7 +382,7 @@
     "517569": "WATCH",
     "519091": "WATCH",
     "519126": "WATCH",
-    "519156": "WATCH",
+    "519156": "AVOID",
     "519183": "WATCH",
     "519477": "AVOID",
     "519552": "AVOID",
@@ -437,7 +437,7 @@
     "523457": "WATCH",
     "523475": "AVOID",
     "523539": "WATCH",
-    "523598": "WATCH",
+    "523598": "HOLD",
     "523606": "AVOID",
     "523610": "AVOID",
     "523618": "WATCH",
@@ -458,7 +458,7 @@
     "524226": "AVOID",
     "524230": "WATCH",
     "524348": "AVOID",
-    "524372": "WATCH",
+    "524372": "AVOID",
     "524394": "HOLD",
     "524404": "AVOID",
     "524470": "AVOID",
@@ -484,7 +484,7 @@
     "526247": "WATCH",
     "526299": "HOLD",
     "526367": "WATCH",
-    "526371": "AVOID",
+    "526371": "WATCH",
     "526433": "AVOID",
     "526506": "AVOID",
     "526570": "AVOID",
@@ -556,7 +556,7 @@
     "531595": "WATCH",
     "531599": "WATCH",
     "531633": "AVOID",
-    "531642": "WATCH",
+    "531642": "AVOID",
     "531717": "AVOID",
     "531719": "AVOID",
     "531761": "AVOID",
@@ -574,14 +574,14 @@
     "532156": "AVOID",
     "532162": "AVOID",
     "532163": "WATCH",
-    "532174": "HOLD",
+    "532174": "BUY",
     "532175": "AVOID",
     "532178": "AVOID",
     "532181": "AVOID",
     "532187": "WATCH",
     "532189": "WATCH",
     "532209": "WATCH",
-    "532210": "BUY",
+    "532210": "HOLD",
     "532215": "BUY",
     "532218": "BUY",
     "532221": "AVOID",
@@ -616,7 +616,7 @@
     "532390": "HOLD",
     "532395": "AVOID",
     "532400": "WATCH",
-    "532406": "WATCH",
+    "532406": "AVOID",
     "532407": "AVOID",
     "532408": "WATCH",
     "532424": "WATCH",
@@ -708,7 +708,7 @@
     "532772": "HOLD",
     "532775": "AVOID",
     "532777": "WATCH",
-    "532779": "AVOID",
+    "532779": "WATCH",
     "532783": "AVOID",
     "532784": "WATCH",
     "532790": "AVOID",
@@ -1067,7 +1067,7 @@
     "543265": "WATCH",
     "543270": "WATCH",
     "543271": "WATCH",
-    "543272": "WATCH",
+    "543272": "AVOID",
     "543273": "WATCH",
     "543275": "WATCH",
     "543276": "WATCH",
@@ -1214,7 +1214,7 @@
     "544012": "AVOID",
     "544014": "AVOID",
     "544020": "AVOID",
-    "544021": "AVOID",
+    "544021": "WATCH",
     "544022": "WATCH",
     "544026": "BUY",
     "544027": "HOLD",
@@ -1319,7 +1319,7 @@
     "544320": "WATCH",
     "544321": "WATCH",
     "544322": "AVOID",
-    "544325": "AVOID",
+    "544325": "WATCH",
     "544333": "AVOID",
     "544336": "AVOID",
     "544339": "AVOID",
@@ -1396,7 +1396,7 @@
     "544580": "WATCH",
     "544583": "AVOID",
     "544587": "WATCH",
-    "544595": "AVOID",
+    "544595": "WATCH",
     "544597": "AVOID",
     "544599": "AVOID",
     "544600": "AVOID",
@@ -1404,7 +1404,7 @@
     "544606": "AVOID",
     "544608": "AVOID",
     "544609": "AVOID",
-    "544612": "AVOID",
+    "544612": "WATCH",
     "544613": "AVOID",
     "544614": "WATCH",
     "544619": "WATCH",
@@ -1689,24 +1689,6 @@
       "roe": 13
     },
     {
-      "id": "540611",
-      "name": "AU Small Finance Bank Limited",
-      "sector": "Banking",
-      "entryDate": "2026-12-20",
-      "entryScores": {
-        "qScore": 92,
-        "vScore": 57,
-        "mScore": 45,
-        "ccs": 70,
-        "evmed": "+5",
-        "signal": "BUY"
-      },
-      "priceCagr1Y": -3,
-      "isBank": true,
-      "gnpa": 1.99,
-      "roe": 14
-    },
-    {
       "id": "500112",
       "name": "State Bank Of India",
       "sector": "Banking",
@@ -1741,6 +1723,24 @@
       "isBank": true,
       "gnpa": 2.42,
       "roe": 15
+    },
+    {
+      "id": "532174",
+      "name": "ICICI Bank Ltd.",
+      "sector": "Banking",
+      "entryDate": "2026-12-26",
+      "entryScores": {
+        "qScore": 89,
+        "vScore": 56,
+        "mScore": 55,
+        "ccs": 71,
+        "evmed": "+8",
+        "signal": "BUY"
+      },
+      "priceCagr1Y": 21,
+      "isBank": true,
+      "gnpa": 1.2,
+      "roe": 16
     }
   ],
   "closedCalls": [
@@ -3468,19 +3468,34 @@
       },
       "exitReason": "Fully valued — price caught up with earnings (signal: HOLD)",
       "priceCagr1YAtExit": 20
+    },
+    {
+      "id": "540611",
+      "name": "AU Small Finance Bank Limited",
+      "sector": "Banking",
+      "entryDate": "2026-12-20",
+      "exitDate": "2026-12-26",
+      "entryScores": {
+        "qScore": 92,
+        "vScore": 57,
+        "mScore": 45,
+        "ccs": 70,
+        "evmed": "+5",
+        "signal": "BUY"
+      },
+      "exitScores": {
+        "qScore": 92,
+        "vScore": 55,
+        "mScore": 45,
+        "ccs": 70,
+        "evmed": "+4",
+        "signal": "BUY"
+      },
+      "exitReason": "Signal changed to BUY",
+      "priceCagr1YAtExit": -2
     }
   ],
   "dailySnapshots": [
-    {
-      "date": "2026-09-26",
-      "totalCompanies": 1433,
-      "buy": 16,
-      "hold": 102,
-      "watch": 596,
-      "avoid": 719,
-      "avgCCS": 45,
-      "activeCalls": 16
-    },
     {
       "date": "2026-09-27",
       "totalCompanies": 1433,
@@ -4370,12 +4385,22 @@
       "avoid": 796,
       "avgCCS": 40,
       "activeCalls": 17
+    },
+    {
+      "date": "2026-12-26",
+      "totalCompanies": 1433,
+      "buy": 21,
+      "hold": 95,
+      "watch": 522,
+      "avoid": 795,
+      "avgCCS": 40,
+      "activeCalls": 17
     }
   ],
   "stats": {
-    "totalCallsEver": 86,
+    "totalCallsEver": 87,
     "currentActiveCalls": 17,
-    "closedCalls": 69,
+    "closedCalls": 70,
     "vindicatedCalls": 38
   }
 }
